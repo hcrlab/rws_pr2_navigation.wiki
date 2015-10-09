@@ -5,7 +5,7 @@ Sonya Alexandrova, Justin Huang, Sarah Elliott and Maya Cakmak , University of W
 This app allows you to save locations on the map and make the robot navigate to those locations.
 Your map may look different than the one below!
 
-![](https://raw.githubusercontent.com/wiki/hcrlab/say_something/images/say_something_screenshot.png)
+![](https://raw.githubusercontent.com/wiki/hcrlab/rws_pr2_navigation/images/navigation_screenshot.png)
 
 
 The _dashboard_ at the top of the app shows notifications about the status of the robot. There are the following notifications:
